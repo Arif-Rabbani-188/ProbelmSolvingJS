@@ -32,4 +32,4 @@ for(let i = 1; i <=input; i++){
     }
 }
 
-console.log(output);
+console.log(output.slice(0, output.length - 2));
