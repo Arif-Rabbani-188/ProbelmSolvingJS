@@ -7,12 +7,16 @@
 // Output: "Hello World"
 
 function capitalizeFirstLetter(input) {
-  let output = "";
-
+    let output = "";
+    
+    // Split the input string into words
   let splitedWords = input.split(" ");
 
+    // Loop through each word
   for (let i = 0; i < splitedWords.length; i++) {
+    // Loop through each character in the word
     for (let j = 0; j < splitedWords[i].length; j++) {
+        // Capitalize the first letter
       if (j === 0) {
         output += splitedWords[i][0].toUpperCase();
         continue;
@@ -20,6 +24,7 @@ function capitalizeFirstLetter(input) {
 
       output += splitedWords[i][j];
     }
+    // Add a space after each word
     output += " ";
   }
   return output.trim();

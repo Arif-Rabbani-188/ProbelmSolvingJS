@@ -13,20 +13,24 @@
 
 function pingPong(input) {
   let output = "";
-
+  // Loop through numbers 1 to input number
   for (let i = 1; i <= input; i++) {
+    // Check if the number is a multiple of both 3 and 5
     if (i % 3 === 0 && i % 5 === 0) {
       output += "PingPong, ";
       continue;
     }
+    // Check if the number is a multiple of 3
     if (i % 3 === 0) {
       output += "Ping, ";
       continue;
     }
+    // Check if the number is a multiple of 5
     if (i % 5 === 0) {
       output += "Pong, ";
       continue;
-    } else {
+    } 
+    else {
       output += i + ", ";
     }
   }

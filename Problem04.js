@@ -7,10 +7,14 @@
 // Output: 9
 
 function findMaxNumber(arr) {
+    // Initialize a variable to hold the maximum number
   let compareVariable = arr[0];
 
+  // Loop through the array
   for (let i = 0; i < arr.length; i++) {
+    // Compare the current element with the maximum
     if (arr[i] > compareVariable) {
+        // If the current element is greater, update the maximum
       compareVariable = arr[i];
     }
   }

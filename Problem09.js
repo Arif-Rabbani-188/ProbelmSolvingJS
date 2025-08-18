@@ -7,9 +7,11 @@
 // Output: 120
 
 function factorial(input) {
+    // Calculate the factorial using a loop
   let output = 1;
-
+    // Loop through numbers from 1 to input
   for (let i = 1; i <= input; i++) {
+    // Multiply the current number with the output
     output *= i;
   }
   return output;

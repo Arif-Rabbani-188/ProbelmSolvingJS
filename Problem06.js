@@ -7,9 +7,12 @@
 // Output: 10
 
 function sumOfArray(input) {
+    // Initialize the output variable
   let output = 0;
 
+  // Loop through the input array
   for (let i = 0; i < input.length; i++) {
+    // Add the current element to the output
     output += input[i];
   }
   return output;
