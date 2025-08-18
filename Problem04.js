@@ -17,4 +17,4 @@ function findMaxNumber(arr) {
   return compareVariable;
 }
 
-console.log(findMaxNumber([5, 1, 9, 3]));
+// console.log(findMaxNumber([5, 1, 9, 3]));

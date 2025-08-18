@@ -15,4 +15,4 @@ function sumOfArray(input) {
   return output;
 }
 
-console.log(sumOfArray([1, 2, 3, 4]));
+// console.log(sumOfArray([1, 2, 3, 4]));

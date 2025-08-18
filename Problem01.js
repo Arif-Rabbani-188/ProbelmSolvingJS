@@ -17,4 +17,4 @@ function reverseString(input) {
   return output;
 }
 
-console.log(reverseString("Hello"));
+// console.log(reverseString("Hello"));

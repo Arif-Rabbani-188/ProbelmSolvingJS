@@ -25,4 +25,4 @@ function capitalizeFirstLetter(input) {
   return output.trim();
 }
 
-console.log(capitalizeFirstLetter("hello world"));
+// console.log(capitalizeFirstLetter("hello world"));

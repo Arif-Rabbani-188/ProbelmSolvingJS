@@ -17,4 +17,4 @@ function removeDuplicates(arr) {
   return output;
 }
 
-console.log(removeDuplicates([1, 2, 2, 3, 4, 4]));
+// console.log(removeDuplicates([1, 2, 2, 3, 4, 4]));

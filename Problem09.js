@@ -15,4 +15,4 @@ function factorial(input) {
   return output;
 }
 
-console.log(factorial(5));
+// console.log(factorial(5));

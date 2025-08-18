@@ -26,4 +26,4 @@ function isPalindrome(input) {
   return output;
 }
 
-console.log(isPalindrome("madam"));
+// console.log(isPalindrome("madam"));

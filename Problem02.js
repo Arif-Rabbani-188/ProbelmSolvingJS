@@ -19,4 +19,4 @@ function vowelsCount(input) {
   return count;
 }
 
-console.log(vowelsCount("Programming"));
+// console.log(vowelsCount("Programming"));

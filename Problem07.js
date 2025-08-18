@@ -17,4 +17,4 @@ function findEvenNumbers(input) {
   return output;
 }
 
-console.log(findEvenNumbers([1, 2, 3, 4, 5, 6]));
+// console.log(findEvenNumbers([1, 2, 3, 4, 5, 6]));

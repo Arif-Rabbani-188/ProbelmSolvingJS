@@ -36,4 +36,4 @@ function pingPong(input) {
   return output;
 }
 
-console.log(pingPong(20));
+// console.log(pingPong(20));
