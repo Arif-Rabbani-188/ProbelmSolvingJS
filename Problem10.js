@@ -11,25 +11,29 @@
 
 // 1, 2, Ping, 4, Pong, Ping, 7, 8, Ping, Pong, 11, Ping, 13, 14, PingPong, 16 …..
 
-let input = 20;
-let output = "";
+function pingPong(input) {
+  let output = "";
 
-for(let i = 1; i <=input; i++){
-    if(i % 3 === 0 && i % 5 === 0){
-        output += "PingPong, "
-        continue
+  for (let i = 1; i <= input; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+      output += "PingPong, ";
+      continue;
     }
-    if(i % 3 === 0){
-        output += "Ping, "
-        continue
+    if (i % 3 === 0) {
+      output += "Ping, ";
+      continue;
     }
-    if(i % 5 === 0){
-        output += "Pong, "
-        continue
+    if (i % 5 === 0) {
+      output += "Pong, ";
+      continue;
+    } else {
+      output += i + ", ";
     }
-    else{
-        output += i + ", "
-    }
+  }
+//slicing to remove the last comma and space
+  output = output.slice(0, output.length - 2);
+
+  return output;
 }
 
-console.log(output.slice(0, output.length - 2));
+console.log(pingPong(20));

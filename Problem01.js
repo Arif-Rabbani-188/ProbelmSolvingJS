@@ -9,12 +9,20 @@
 
 
 
-let input = "Hello"
-let splitInput = input.split("")
-let output = "";
+// let input = "Hello"
+// let splitInput = input.split("")
+// let output = "";
 
-for(let i =splitInput.length - 1; i >= 0; i--){
-     output += splitInput[i];
+function reverseString(input){
+     let splitInput = input.split("");
+     let output = "";
+
+     for(let i =splitInput.length - 1; i >= 0; i--){
+          output += splitInput[i];
+     }
+
+     return output;
 }
 
-console.log(output);
+
+console.log(reverseString("Hello"));

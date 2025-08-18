@@ -6,11 +6,13 @@
 // Input: [1, 2, 3, 4]
 // Output: 10
 
-let input = [1, 2, 3, 4];
+function sumOfArray(input) {
 let output = 0;
 
-for(let i = 0; i < input.length; i++){
-    output += input[i] 
+    for (let i = 0; i < input.length; i++) {
+        output += input[i];
+    }
+    return output;
 }
 
-console.log(output);
+console.log(sumOfArray([1, 2, 3, 4]));

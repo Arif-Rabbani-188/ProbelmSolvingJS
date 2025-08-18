@@ -7,17 +7,15 @@
 // Output: [1, 2, 3, 4]
 
 
-let input = [1, 2, 2, 3, 4, 4];
-let initialNumber = input[0];
-let output = []
+function removeDuplicates(arr) {
+    let output = [];
 
-for(let i = 0; i < input.length; i++){
-    if(output.includes(input[i])){
-        continue
+    for (let i = 0; i < arr.length; i++) {
+        if (!output.includes(arr[i])) {
+            output.push(arr[i]);
+        }
     }
-    else{
-        output.push(input[i])
-    }
+    return output;
 }
 
-console.log(output);
+console.log(removeDuplicates([1, 2, 2, 3, 4, 4]));

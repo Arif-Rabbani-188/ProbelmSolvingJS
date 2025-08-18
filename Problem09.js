@@ -7,11 +7,13 @@
 // Output: 120
 
 
-let input = 5;
+function factorial(input) {
 let output = 1;
 
-for(let i = 1; i <= input; i++){
-    output *= i
+    for (let i = 1; i <= input; i++) {
+        output *= i;
+    }
+    return output;
 }
 
-console.log(output);
+console.log(factorial(5));

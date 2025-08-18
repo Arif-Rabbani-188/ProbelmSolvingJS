@@ -8,21 +8,22 @@
 // Input: "hello"
 // Output: false
 
+function isPalindrome(input) {
+  input = input.toUpperCase();
+  let reversedInput = "";
 
-let input = "madam"
-input = input.toUpperCase();
-let reversedInput = "";
+  let splitedInput = input.split("");
 
-let splitedInput = input.split("");
+  let output = false;
 
-let output = false;
-
-for(let i = splitedInput.length - 1; i >= 0; i--){
+  for (let i = splitedInput.length - 1; i >= 0; i--) {
     reversedInput += splitedInput[i];
+  }
+
+  if (input === reversedInput) {
+    output = true;
+  }
+  return output;
 }
 
-if(input === reversedInput){
-    output = true
-}
-
-console.log(output)
+console.log(isPalindrome("madam"));
