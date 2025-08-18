@@ -6,14 +6,13 @@
 // Input: 5
 // Output: 120
 
-
 function factorial(input) {
-let output = 1;
+  let output = 1;
 
-    for (let i = 1; i <= input; i++) {
-        output *= i;
-    }
-    return output;
+  for (let i = 1; i <= input; i++) {
+    output *= i;
+  }
+  return output;
 }
 
 console.log(factorial(5));

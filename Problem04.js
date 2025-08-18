@@ -7,14 +7,14 @@
 // Output: 9
 
 function findMaxNumber(arr) {
-    let compareVariable = arr[0];
+  let compareVariable = arr[0];
 
-    for (let i = 0; i < arr.length; i++) {
-        if (arr[i] > compareVariable) {
-            compareVariable = arr[i];
-        }
+  for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > compareVariable) {
+      compareVariable = arr[i];
     }
-    return compareVariable;
+  }
+  return compareVariable;
 }
 
 console.log(findMaxNumber([5, 1, 9, 3]));

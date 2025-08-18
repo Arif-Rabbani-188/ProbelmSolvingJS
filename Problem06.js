@@ -7,12 +7,12 @@
 // Output: 10
 
 function sumOfArray(input) {
-let output = 0;
+  let output = 0;
 
-    for (let i = 0; i < input.length; i++) {
-        output += input[i];
-    }
-    return output;
+  for (let i = 0; i < input.length; i++) {
+    output += input[i];
+  }
+  return output;
 }
 
 console.log(sumOfArray([1, 2, 3, 4]));

@@ -6,16 +6,15 @@
 // Input: [1, 2, 2, 3, 4, 4]
 // Output: [1, 2, 3, 4]
 
-
 function removeDuplicates(arr) {
-    let output = [];
+  let output = [];
 
-    for (let i = 0; i < arr.length; i++) {
-        if (!output.includes(arr[i])) {
-            output.push(arr[i]);
-        }
+  for (let i = 0; i < arr.length; i++) {
+    if (!output.includes(arr[i])) {
+      output.push(arr[i]);
     }
-    return output;
+  }
+  return output;
 }
 
 console.log(removeDuplicates([1, 2, 2, 3, 4, 4]));

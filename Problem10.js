@@ -30,7 +30,7 @@ function pingPong(input) {
       output += i + ", ";
     }
   }
-//slicing to remove the last comma and space
+  //slicing to remove the last comma and space
   output = output.slice(0, output.length - 2);
 
   return output;

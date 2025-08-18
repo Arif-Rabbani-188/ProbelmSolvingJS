@@ -6,23 +6,15 @@
 // Input: "hello"
 // Output: "olleh"
 
+function reverseString(input) {
+  let splitInput = input.split("");
+  let output = "";
 
+  for (let i = splitInput.length - 1; i >= 0; i--) {
+    output += splitInput[i];
+  }
 
-
-// let input = "Hello"
-// let splitInput = input.split("")
-// let output = "";
-
-function reverseString(input){
-     let splitInput = input.split("");
-     let output = "";
-
-     for(let i =splitInput.length - 1; i >= 0; i--){
-          output += splitInput[i];
-     }
-
-     return output;
+  return output;
 }
-
 
 console.log(reverseString("Hello"));
